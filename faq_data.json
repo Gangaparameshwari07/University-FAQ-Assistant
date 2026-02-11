@@ -1,0 +1,54 @@
+{
+  "faqs": [
+    {
+      "q": "What are the admission requirements?",
+      "a": "Admission requirements include: High school diploma or equivalent, SAT/ACT scores, transcripts, letters of recommendation, and personal essay. Minimum GPA of 3.0 required.",
+      "keywords": ["admission", "requirements", "apply", "application", "enroll", "enrollment"]
+    },
+    {
+      "q": "How do I register for courses?",
+      "a": "Course registration is done through the student portal. Log in with your credentials, navigate to 'Registration', select your courses, and confirm. Registration opens 2 weeks before each semester.",
+      "keywords": ["register", "registration", "courses", "classes", "enroll", "schedule"]
+    },
+    {
+      "q": "What is the tuition fee?",
+      "a": "Undergraduate tuition is $15,000 per semester for full-time students (12-18 credits). Graduate tuition is $1,200 per credit hour. Financial aid and scholarships are available.",
+      "keywords": ["tuition", "fee", "cost", "price", "payment", "financial"]
+    },
+    {
+      "q": "Where is the library located?",
+      "a": "The main library is located in Building A, first floor. Open Monday-Friday 8AM-10PM, weekends 10AM-6PM. Access requires student ID.",
+      "keywords": ["library", "location", "hours", "books", "study"]
+    },
+    {
+      "q": "How do I drop or add a course?",
+      "a": "Add/drop period is the first week of classes. Log into the student portal, go to 'Registration', and modify your schedule. After week 1, you'll need advisor approval.",
+      "keywords": ["drop", "add", "withdraw", "change", "course", "class"]
+    },
+    {
+      "q": "What is the refund policy?",
+      "a": "100% refund if dropped before semester starts, 75% in week 1, 50% in week 2, 25% in week 3, no refund after week 3.",
+      "keywords": ["refund", "policy", "money", "cancel", "drop"]
+    },
+    {
+      "q": "How do I contact academic advisors?",
+      "a": "Academic advisors can be reached via email at advisors@university.edu or by appointment through the student portal. Walk-in hours: Monday-Friday 9AM-4PM in Student Services Building.",
+      "keywords": ["advisor", "advising", "contact", "help", "guidance"]
+    },
+    {
+      "q": "What are the graduation requirements?",
+      "a": "Graduation requires: 120 credit hours minimum, 2.0 GPA minimum, completion of major requirements, general education requirements, and residency requirement of 30 credits at our university.",
+      "keywords": ["graduation", "graduate", "requirements", "degree", "diploma"]
+    },
+    {
+      "q": "Where can I park on campus?",
+      "a": "Student parking is available in Lots B, C, and D. Parking permit required ($200/semester). Purchase permits at Campus Security Office. Visitor parking in Lot A.",
+      "keywords": ["parking", "park", "car", "vehicle", "permit"]
+    },
+    {
+      "q": "What dining options are available?",
+      "a": "Campus has 3 dining halls: Main Cafeteria (Building B), Food Court (Student Center), and Café Express (Library). Meal plans available: 10, 15, or 20 meals per week.",
+      "keywords": ["dining", "food", "cafeteria", "meal", "eat", "restaurant"]
+    }
+  ]
+}
